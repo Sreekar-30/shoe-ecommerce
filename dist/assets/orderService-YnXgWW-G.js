@@ -1,0 +1,1 @@
+import{e as r}from"./index-_zwyndB2.js";const e=async s=>{const{data:a}=await r.post("/orders/checkout-session",s);return a},o=async s=>{const{data:a}=await r.get("/orders/verify",{params:{sessionId:s}});return a};export{e as c,o as v};
